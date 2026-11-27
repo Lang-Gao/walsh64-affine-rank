@@ -1,0 +1,7 @@
+name = "walsh64"
+version = "1.0.0"
+defaultTargets = ["Walsh64"]
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Walsh64"

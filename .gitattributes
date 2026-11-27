@@ -1,0 +1,7 @@
+* text=auto
+*.lean text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+# check.py verifies the upstream Git blob against these exact bytes.
+/catalogue/index.json -text
