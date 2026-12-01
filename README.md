@@ -1,8 +1,12 @@
 # The maximum affine rank of a 64-point flat Walsh spectrum
 
+**English** · [中文全文](README-zh.md) · [中文证明](PROOF-zh.md)
+
+64 点带符号平坦 Walsh 谱的最大仿射秩恰为 **14**。
+
 Let 64 distinct binary frequencies carry coefficients in {−1,1}. If their Walsh sum has magnitude 8 at every character, the largest possible affine dimension of the support is **14**. This is the case $h=3$ of Tarannikov’s conjecture for supports of size $4^h$. Theorem 2 of Tarannikov’s paper constructs examples in every affine dimension from 6 through 14. [Original conjecture, p. 137](https://www.mathnet.ru/eng/dm65) · [English edition](https://doi.org/10.1515/156939206778609769)
 
-[Mathematical proof](PROOF.md) · [中文摘要](SUMMARY-zh.md) · [中文归纳证明](ODD-RANK-zh.md) · [Lean instructions](lean/README-zh.md)
+[Full proof](PROOF.md) · [Summary](SUMMARY.md) · [Odd-support rank bound](ODD-RANK.md) · [Lean verification](lean/README.md) · [Review history](REVIEW.md)
 
 The upper bound follows from a rank estimate for the odd coefficients of a flat integer Walsh expansion. At odd-support sizes 32, 36, 40, 44 and 48 the affine dimensions are at most 8, 9, 10, 11 and 12. At sufficiently high rank, differences between an affine-independent subset and the remaining points force a direction with exactly two, four or six unordered pairs. Quotienting along it preserves flatness. A short binary-code bound controls the dimension recovered when lifting the odd support back. The two quotients of a hypothetical rank-15 witness give an incompatible lower bound at each possible final weight.
 

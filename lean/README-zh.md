@@ -1,6 +1,8 @@
 # Lean 形式化验证
 
-第八轮总入口是 `Walsh64.sharp14 : HasWitness 14 ∧ UpperBound`。工程固定 Lean 4.19.0，使用 Lean 标准库。`HasWitness n` 要求 64 点带符号平坦谱的支撑仿射张满 $n$ 维立方体。主定理给出 $n=14$ 的例子，并证明所有满足这个谓词的 $n$ 都至多为 14。定理依赖的几何引理和计数均在工程内证明。任意嵌入支撑到其仿射包的坐标约化见纸面证明，秩 6 至 13 的构造见 Tarannikov 定理 2。[数学证明与文献](../PROOF.md)
+中文 · [English](README.md)
+
+第八轮总入口是 `Walsh64.sharp14 : HasWitness 14 ∧ UpperBound`。工程固定 Lean 4.19.0，使用 Lean 标准库。`HasWitness n` 要求 64 点带符号平坦谱的支撑仿射张满 $n$ 维立方体。主定理给出 $n=14$ 的例子，并证明所有满足这个谓词的 $n$ 都至多为 14。定理依赖的几何引理和计数均在工程内证明。任意嵌入支撑到其仿射包的坐标约化见纸面证明，秩 6 至 13 的构造见 Tarannikov 定理 2。[数学证明与文献](../PROOF-zh.md)
 
 | 定理或模块 | 验证对象 |
 |---|---|
@@ -28,4 +30,4 @@ lake build
 lake env lean -DwarningAsError=true Audit.lean
 ~~~
 
-`Audit.lean` 输出总定理类型与所用公理。PowerShell 检查器接受 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。工程还保留早期依赖外部分类的入口，供核对历史证明。第八轮的总定理独立于该分类。[总入口](Walsh64/RoundEight.lean) · [主证明](../PROOF.md) · [第七轮历史依赖](../ROUND7-zh.md)
+`Audit.lean` 输出总定理类型与所用公理。PowerShell 检查器接受 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。工程还保留早期依赖外部分类的入口，供核对历史证明。第八轮的总定理独立于该分类。[总入口](Walsh64/RoundEight.lean) · [主证明](../PROOF-zh.md) · [第七轮历史依赖](../ROUND7-zh.md)
