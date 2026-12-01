@@ -35,8 +35,8 @@ D′ 非空。平移商空间使 D′ 的仿射包成为线性子空间 U。在�
 
 若 k 足够大，任选一个 h 维子码。其非零向量总重量至少 4(2ʰ−1)，每个坐标则或者恒零，或者恰在 2ʰ⁻¹ 个码字上为 1，故总重量至多 t·2ʰ⁻¹。t=2 时取 h=1，t=4 时取 h=2，t=6 时取 h=3，三者都矛盾。因此 k 分别至多为 0、1、2。恢复 U 以及第一次投影丢掉的至多一个维度，得到
 ```math
-\operatorname{affdim}D\le1+\operatorname{affdim}D'+k
-\le\operatorname{affdim}D'+t/2.
+\mathrm{affdim}\,D\le1+\mathrm{affdim}\,D'+k
+\le\mathrm{affdim}\,D'+t/2.
 ```
 
 ## 归纳与原问题

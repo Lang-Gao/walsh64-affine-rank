@@ -2,7 +2,7 @@
 
 [中文](README-zh.md) · English
 
-The main theorem from round eight is `Walsh64.sharp14 : HasWitness 14 ∧ UpperBound`. The project pins Lean 4.19.0 and uses the Lean standard library. `HasWitness n` requires the support of a signed, flat 64-point spectrum to affinely span the $`n`$-dimensional cube. The theorem constructs a witness for $n=14$ and proves $n\le14$ whenever `HasWitness n` holds. The project proves the geometric lemmas and counting results used by the theorem. The manuscript gives the change of coordinates from an arbitrary embedded support to its affine span. Tarannikov’s Theorem 2 gives constructions in ranks 6 through 13. [Mathematical proof and references](../PROOF.md)
+The main theorem from round eight is `Walsh64.sharp14 : HasWitness 14 ∧ UpperBound`. The project pins Lean 4.19.0 and uses the Lean standard library. `HasWitness n` requires the support of a signed, flat 64-point spectrum to affinely span the $`n`$-dimensional cube. The theorem constructs a witness for $`n=14`$ and proves $`n\le14`$ whenever `HasWitness n` holds. The project proves the geometric lemmas and counting results used by the theorem. The manuscript gives the change of coordinates from an arbitrary embedded support to its affine span. Tarannikov’s Theorem 2 gives constructions in ranks 6 through 13. [Mathematical proof and references](../PROOF.md)
 
 | Theorem or module | What it verifies |
 |---|---|

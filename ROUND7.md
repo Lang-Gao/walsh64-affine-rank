@@ -4,21 +4,21 @@ English · [简体中文](ROUND7-zh.md)
 
 > This note records the classification argument used in round seven. In round eight the odd-support rank bound gave a proof of the main theorem, `Walsh64.sharp14`, independent of classification. The external inputs listed below apply to the round seven theorems. [Current proof and scope of verification](README.md)
 
-**27 November 2026.** Let $S\subseteq\mathbb F_2^n$ consist of 64 distinct frequencies with coefficients in $`\{-1,1\}`$ and all Walsh sums equal to $\pm8$. For a nonzero direction $d$, write $t(d)$ for the number of unordered pairs satisfying $x+y=d$. We distinguish the original 64-point support from the support of the odd coefficients after a quotient.
+**27 November 2026.** Let $`S\subseteq\mathbb F_2^n`$ consist of 64 distinct frequencies with coefficients in $`\{-1,1\}`$ and all Walsh sums equal to $`\pm8`$. For a nonzero direction $`d`$, write $`t(d)`$ for the number of unordered pairs satisfying $`x+y=d`$. We distinguish the original 64-point support from the support of the odd coefficients after a quotient.
 
 ## The two targets and the combined theorem
 
 | Lean theorem | Mathematical conclusion | External input |
 |---|---|---|
 | `full_of_weight48` | If the actual pair of branches after the second quotient has 48 common odd points, those points affinely span the 13-dimensional quotient. This excludes affine rank 12. | None |
-| `multiplicity_cap_of_catalogues` | For a hypothetical candidate affinely spanning dimension 15, each nonzero direction satisfies $t(d)\le6$. Since the pair count is even, its possible values are 0, 2, 4 and 6. | Classification of triorthogonal point sets as specified in the table below |
+| `multiplicity_cap_of_catalogues` | For a hypothetical candidate affinely spanning dimension 15, each nonzero direction satisfies $`t(d)\le6`$. Since the pair count is even, its possible values are 0, 2, 4 and 6. | Classification of triorthogonal point sets as specified in the table below |
 | `sharp14_of_catalogues` | A witness attains affine rank 14, and every signed 64-point flat spectrum has affine rank at most 14. | The entries used in the direction table, coverage at 40 and 44 points after the second quotient, and coverage by the six terminal classes at 48 points and rank 13 |
 
 The full-rank hypothesis in dimension 15 is essential for the six-pair cap. The explicit rank-14 witness has a direction containing exactly 32 pairs. The Lean theorem is `Endpoint.has_period_witness_14`. Likewise, the first theorem uses the coefficients and spanning properties of the actual flat branches. A 48-point set of rank 12 with an even number of pairs in every direction can exist. [Combined Lean theorem](lean/Walsh64/RoundSeven.lean) · [Witness](lean/Walsh64/EndpointCube.lean)
 
 ## Excluding the original direction multiplicities
 
-After quotienting along an original direction, the two flat rows have the same odd support $D$. It has $|D|=64-2t$ points, and each row also has $t/2$ coefficients of magnitude 2. Each use of “classification” below refers to a dimension bound or coverage by representatives for binary point sets. These inputs appear as parameters in the Lean theorems. All dimensions in the table are affine dimensions.
+After quotienting along an original direction, the two flat rows have the same odd support $`D`$. It has $`|D|=64-2t`$ points, and each row also has $`t/2`$ coefficients of magnitude 2. Each use of “classification” below refers to a dimension bound or coverage by representatives for binary point sets. These inputs appear as parameters in the Lean theorems. All dimensions in the table are affine dimensions.
 
 | Unordered pairs in the original direction | Odd points after the quotient | Reason for exclusion |
 |---:|---:|---|
@@ -41,7 +41,7 @@ For a fixed nonzero direction, the 64 points form at most 32 disjoint pairs. The
 
 Suppose the 48 odd points affinely span a 12-dimensional hyperplane in the 13-dimensional quotient. The other row’s four doubled coefficients all lie outside. Flatness forces their positions to form an affine plane and their four signs to have positive product. Fold along the two directions of the plane. After division by 2, each of the three slices indexed by a nontrivial character gives an integer spectrum of amplitude 4. The union of their supports contains the image of the original odd support.
 
-Let $d$ count the doubled coefficients in one row and let $H$ be the linear rank of its support after lifting each point $p$ to $(1,p)$. A product in the Gaussian integers gives $H+d\le7$. The symmetric difference of the three odd supports is empty. Together with the intersection sizes, this bounds the homogeneous rank of the union of the three rows by 10, hence its affine rank by 9. Restoring the two folded directions gives affine rank at most $9+2=11$ for the original odd points, contradicting the assumed rank 12. This argument covers the entire branch and dispenses with a separate enumeration of the 85 classes at this rank. [Single-row inequality](lean/Walsh64/GaussianRow.lean) · [Union of three rows](lean/Walsh64/PlaneRank.lean) · [Branch exclusion](lean/Walsh64/ExcludeRankTwelve.lean)
+Let $`d`$ count the doubled coefficients in one row and let $`H`$ be the linear rank of its support after lifting each point $`p`$ to $`(1,p)`$. A product in the Gaussian integers gives $`H+d\le7`$. The symmetric difference of the three odd supports is empty. Together with the intersection sizes, this bounds the homogeneous rank of the union of the three rows by 10, hence its affine rank by 9. Restoring the two folded directions gives affine rank at most $`9+2=11`$ for the original odd points, contradicting the assumed rank 12. This argument covers the entire branch and dispenses with a separate enumeration of the 85 classes at this rank. [Single-row inequality](lean/Walsh64/GaussianRow.lean) · [Union of three rows](lean/Walsh64/PlaneRank.lean) · [Branch exclusion](lean/Walsh64/ExcludeRankTwelve.lean)
 
 ## Removing the classification input at 24 points
 

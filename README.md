@@ -4,7 +4,7 @@
 
 64 点带符号平坦 Walsh 谱的最大仿射秩恰为 **14**。
 
-Let 64 distinct binary frequencies carry coefficients in {−1,1}. If their Walsh sum has magnitude 8 at every character, the largest possible affine dimension of the support is **14**. This is the case $h=3$ of Tarannikov’s conjecture for supports of size $4^h$. Theorem 2 of Tarannikov’s paper constructs examples in every affine dimension from 6 through 14. [Original conjecture, p. 137](https://www.mathnet.ru/eng/dm65) · [English edition](https://doi.org/10.1515/156939206778609769)
+Let 64 distinct binary frequencies carry coefficients in {−1,1}. If their Walsh sum has magnitude 8 at every character, the largest possible affine dimension of the support is **14**. This is the case $`h=3`$ of Tarannikov’s conjecture for supports of size $`4^h`$. Theorem 2 of Tarannikov’s paper constructs examples in every affine dimension from 6 through 14. [Original conjecture, p. 137](https://www.mathnet.ru/eng/dm65) · [English edition](https://doi.org/10.1515/156939206778609769)
 
 [Full proof](PROOF.md) · [Summary](SUMMARY.md) · [Odd-support rank bound](ODD-RANK.md) · [Lean verification](lean/README.md) · [Review history](REVIEW.md)
 
@@ -32,6 +32,6 @@ python3 -B check.py
 
 The Lean audit prints the type and axioms of the main theorem. Its axiom report lists only `propext`, `Classical.choice` and `Quot.sound`. The PowerShell script also checks the reported axioms against that list. The optional Python check uses the standard library. It evaluates the rank-14 witness on all 16,384 characters and checks the supplementary representatives and the pinned catalogue index.
 
-This AI-assisted manuscript includes reviews by AI models. Human expert review of the manuscript is pending. The result concerns the 64-point case ($h=3$), and we make no claim of priority.
+This AI-assisted manuscript includes reviews by AI models. Human expert review of the manuscript is pending. The result concerns the 64-point case ($`h=3`$), and we make no claim of priority.
 
 The original code is available under the MIT License, and the manuscript and documentation under CC BY 4.0. The catalogue retains its upstream attribution. [License and attribution](LICENSE)
