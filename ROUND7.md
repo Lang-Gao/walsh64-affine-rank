@@ -4,7 +4,7 @@ English · [简体中文](ROUND7-zh.md)
 
 > This note records the classification argument used in round seven. In round eight the odd-support rank bound gave a proof of the main theorem, `Walsh64.sharp14`, independent of classification. The external inputs listed below apply to the round seven theorems. [Current proof and scope of verification](README.md)
 
-**27 November 2026.** Let $S\subseteq\mathbb F_2^n$ consist of 64 distinct frequencies with coefficients in $\{-1,1\}$ and all Walsh sums equal to $\pm8$. For a nonzero direction $d$, write $t(d)$ for the number of unordered pairs satisfying $x+y=d$. We distinguish the original 64-point support from the support of the odd coefficients after a quotient.
+**27 November 2026.** Let $S\subseteq\mathbb F_2^n$ consist of 64 distinct frequencies with coefficients in $`\{-1,1\}`$ and all Walsh sums equal to $\pm8$. For a nonzero direction $d$, write $t(d)$ for the number of unordered pairs satisfying $x+y=d$. We distinguish the original 64-point support from the support of the odd coefficients after a quotient.
 
 ## The two targets and the combined theorem
 
